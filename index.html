@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunhemp BD — শণ | Green manure &amp; bast fibre guide</title>
+<meta name="description" content="Offline bilingual EN/বাংলা guide to sunhemp (শণ, Crotalaria juncea) in Bangladesh: source-labelled facts, uses, planner, safety checklist, log and quiz.">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header><div class="wrap">
+<button id="langBtn" type="button">বাংলা</button>
+<h1 id="title">🌿 Sunhemp BD — শণ</h1>
+<p id="subtitle"></p>
+<nav id="tabs" role="tablist"></nav>
+</div></header>
+<main class="wrap">
+<section id="tab-guide"><div id="facts" class="grid"></div></section>
+<section id="tab-uses" hidden>
+<div class="row"><input type="search" id="useSearch"><select id="useCat" style="width:auto"></select></div>
+<div id="uses" class="grid"></div><p id="useEmpty" class="empty" hidden></p>
+</section>
+<section id="tab-plan" hidden>
+<form id="planForm">
+<label><span id="lArea"></span><input id="area" type="number" step="any" value="33"></label>
+<label><span id="lUnit"></span><select id="unit"></select></label>
+<label><span id="lPurpose"></span><select id="purpose"></select></label>
+<label><span id="lPrice"></span><input id="price" type="number" step="any" min="0"></label>
+<label><span id="lSow"></span><input id="sow" type="date"></label>
+<button type="submit" id="planBtn"></button>
+</form>
+<p class="err" id="planErr"></p>
+<div class="result" id="planOut"></div>
+<p class="note" id="planNote"></p>
+</section>
+<section id="tab-safety" hidden><div id="safety" class="grid"></div><p class="note" id="safetyNote"></p></section>
+<section id="tab-log" hidden>
+<form id="logForm">
+<label><span id="lLogDate"></span><input id="logDate" type="date" required></label>
+<label><span id="lLogKind"></span><select id="logKind"></select></label>
+<label><span id="lLogKg"></span><input id="logKg" type="number" step="any" required></label>
+<label><span id="lLogNote"></span><input id="logNote" type="text" maxlength="120"></label>
+<button type="submit" id="logBtn"></button>
+</form>
+<p class="err" id="logErr"></p>
+<div class="result" id="logTotals"></div>
+<ul id="logList"></ul><p id="logEmpty" class="empty"></p>
+<h2 id="dataH"></h2>
+<label class="block"><span id="lData"></span><textarea id="importText" rows="5"></textarea></label>
+<div class="row"><button id="exportBtn" type="button"></button><button id="importBtn" type="button"></button></div>
+<p class="err" id="dataErr"></p>
+<label class="block"><span id="lErase"></span><input id="eraseText" type="text"></label>
+<button id="eraseBtn" class="danger" type="button"></button>
+</section>
+<section id="tab-quiz" hidden><div id="quiz"></div></section>
+</main>
+<footer class="wrap" id="footer"></footer>
+<script src="js/core.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
